@@ -3045,7 +3045,7 @@ body:not(:has(.site)) a:hover {
 }
 /* Priority: Solutions and Demos always stay in the bar. When there is not enough room, AI Library goes into "More" first,
    then Customers Directory and About Us. */
-@media (max-width: 1270px) {
+@media (max-width: 1330px) {
   .eb-nav-m1,
   .eb-nav-m3,
   .eb-nav-m4 {
@@ -3058,9 +3058,46 @@ body:not(:has(.site)) a:hover {
     display: block;
   }
 }
+/* Narrow desktop bars keep the call button as a phone icon only (no number, no hover text), so the number is never lost.
+   Below 900px the burger menu takes over and the number lives inside it. */
 @media (max-width: 1100px) {
+  .eb-nav-phone .nb-phone-text,
+  .eb-nav-phone .nb-call-b {
+    display: none;
+  }
+  .eb-nav-phone .nb-call-a {
+    animation: none;
+    opacity: 1;
+  }
+}
+@media (max-width: 900px) {
   .eb-nav-phone {
     display: none !important;
+  }
+}
+/* Spanish labels are wider ("Directorio de clientes", "Agenda una llamada"), so the same collapses happen earlier:
+   without this the "Book a call" button is cut off between about 1270px and 1500px. */
+@media (max-width: 1520px) {
+  html[lang="es"] .eb-nav-m1,
+  html[lang="es"] .eb-nav-m3,
+  html[lang="es"] .eb-nav-m4 {
+    display: none !important;
+  }
+  html[lang="es"] .eb-nav-more,
+  html[lang="es"] .eb-more-g1,
+  html[lang="es"] .eb-more-g3,
+  html[lang="es"] .eb-more-g4 {
+    display: block;
+  }
+}
+@media (max-width: 1260px) {
+  html[lang="es"] .eb-nav-phone .nb-phone-text,
+  html[lang="es"] .eb-nav-phone .nb-call-b {
+    display: none;
+  }
+  html[lang="es"] .eb-nav-phone .nb-call-a {
+    animation: none;
+    opacity: 1;
   }
 }
 /* A menu button never wraps onto two lines */

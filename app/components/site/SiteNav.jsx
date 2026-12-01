@@ -58,7 +58,7 @@ function CallLabel({ lang }) {
     <span className="nb-call-swap">
       <span className="nb-call-a">
         <PhoneIcon />
-        {PHONE_SHOWN}
+        <span className="nb-phone-text">{PHONE_SHOWN}</span>
       </span>
       <span className="nb-call-b" aria-hidden="true">
         <PhoneIcon />
