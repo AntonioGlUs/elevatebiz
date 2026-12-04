@@ -10,5 +10,8 @@ elevatebiz-site.zip
 *.tsbuildinfo
 docs/
 
+# Local copies of the Supabase Edge Functions (they live in Supabase); kept out of this public repository
+supabase/
+
 # Local settings of the Claude app (how to start the dev server); not part of the site
 .claude/

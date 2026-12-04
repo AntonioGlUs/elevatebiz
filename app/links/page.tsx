@@ -48,7 +48,7 @@ function Icon({ name }: { name: IconName }) {
 // Page reached by scanning the NFC wristband: a small link hub (like a Linktree).
 const COPY: Record<Lang, { tagline: string; links: { label: string; hint: string; href: string; icon: IconName; primary?: boolean; download?: boolean }[] }> = {
   en: {
-    tagline: "AI automation and marketing for small and medium businesses.",
+    tagline: "AI automation and marketing for businesses.",
     links: [
       { label: "Book a free call", icon: "calendar", hint: "Let's talk about your business", href: BOOKING_URL, primary: true },
       { label: "Visit our website", icon: "laptop", hint: "elevatebiz.ai", href: "https://elevatebiz.ai" },
@@ -56,7 +56,7 @@ const COPY: Record<Lang, { tagline: string; links: { label: string; hint: string
     ],
   },
   es: {
-    tagline: "Automatización con IA y marketing para pequeñas y medianas empresas.",
+    tagline: "Automatización con IA y marketing para empresas.",
     links: [
       { label: "Agenda una llamada gratis", icon: "calendar", hint: "Hablemos de tu negocio", href: BOOKING_URL, primary: true },
       { label: "Visita nuestro sitio", icon: "laptop", hint: "elevatebiz.ai", href: "https://elevatebiz.ai" },
