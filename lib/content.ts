@@ -19,8 +19,6 @@ export const TEXT = {
     heroAssure: "No contract · Cancel anytime*",
     // Footnote for the asterisk above, shown in the footer
     footerAssureNote: "* Limited-time offer, for the launch only: no contract and cancel anytime.",
-    heroBtnSecondary: "See how it works",
-    trustedBy: "Trusted by business owners across industries",
     worksWith: "Built with technology you can trust",
     seeItTitle: "See it in action",
     seeItSubtitle:
@@ -32,18 +30,6 @@ export const TEXT = {
     waName: "ElevateBiz Assistant",
     waOnline: "online",
     waMessagePlaceholder: "Message",
-    // Mission section (painXBold is shown in bold, followed by painX)
-    painTitle: "Our mission: AI for everyone",
-    painSubtitle:
-      "We believe AI shouldn't be reserved for big tech companies with big budgets. We make it simple, useful, and within reach of every business owner.",
-    pain1Bold: "We remove the complexity",
-    pain1: ", even from our words. We choose plain language over tech talk, so every business owner understands what we build.",
-    pain2Bold: "We handle the technical side",
-    pain2: ", so you don't have to worry about how complex the technology is. Just enjoy the results.",
-    pain3Bold: "We stay by your side",
-    pain3: ", because building a business is hard and beautiful, and we're here to make it lighter.",
-    pain4Bold: "Your own tech advisor",
-    pain4: ", recommending what's best for your business, like having an engineer on your team.",
     servicesTitle: "What we build for you",
     svc1Title: "AI customer agents",
     svc1Desc:
@@ -60,19 +46,7 @@ export const TEXT = {
     svc5Title: "Live while it grows",
     svc5Desc:
       "Let AI take care of growing your business, from booking to follow-up. You enjoy your free time.",
-    svcMore: "See more",
     howTitle: "It's that simple",
-    step1Label: "Step 1",
-    step1Title: "We talk about your business",
-    step1Desc:
-      "A 45-minute call to understand what's taking up most of your time.",
-    step2Label: "Step 2",
-    step2Title: "We build it for you",
-    step2Desc:
-      "We design and set everything up. You don't touch anything technical.",
-    step3Label: "Step 3",
-    step3Title: "You get your time back",
-    step3Desc: "You start seeing results from the very first week.",
     whoTitle: "See a lead get routed automatically",
     diagSubtitle:
       "No dashboards to check. The right lead reaches the right person on its own.",
@@ -85,9 +59,6 @@ export const TEXT = {
     faqTitle: "Questions & answers",
     faqSubtitle:
       "The things business owners usually ask us before getting started.",
-    testimonialQuote:
-      "[CUSTOMER QUOTE: how ElevateBiz saved them time or brought in more customers]",
-    testimonialName: "[Client name], [Business name]",
     newsletterTitle: "Not ready to talk yet?",
     newsletterSubtitle:
       "Get one practical automation idea for your business in your inbox, every couple of weeks. Or leave us a message and we'll get back to you.",
@@ -109,25 +80,9 @@ export const TEXT = {
     formSuccessGeneric: "Thanks! An advisor will contact you soon.",
     formDepartments: { sales: "Sales", support: "Support", partnerships: "Partnerships" } as Record<string, string>,
     ctaTitle: "Ready to get your time back?",
-    ctaSubtitle:
-      "Take the free assessment and see where your marketing, online presence and automation stand today.",
-    ctaButton: "Take the free assessment",
-    footerTagline:
-      "AI automation and marketing for small and medium businesses.",
-    footerBookCall: "Take the assessment",
     footerBackToTop: "Back to top",
     footerCopyright: "© 2026 ElevateBiz. All rights reserved.",
-    footerDemoNotice: "This is a demo site, still a work in progress.",
     footerPrivacy: "Privacy Policy",
-    previewNotice:
-      "Preview mode: some features are fully built but intentionally switched off until our official launch.",
-    // Extra note under the preview notice (bold part + rest of the sentence)
-    previewNoteTitle: "In the meantime:",
-    previewNoteChatBold: "Have questions?",
-    previewNoteChat: "Ask our chatbot. It's live and ready to help.",
-    previewNoteMoreBold: "Need more info?",
-    previewNoteMore: "Fill out the contact form.",
-    previewNoticeButton: "Got it",
     cookieText: "We use cookies to measure how the site is used and improve it. You can accept them all or choose which ones to allow.",
     cookieAccept: "Accept all",
     cookieSettings: "Cookie settings",
@@ -159,8 +114,6 @@ export const TEXT = {
     heroBtnPrimary: "Estoy listo para conseguir más clientes",
     heroAssure: "Sin contrato · Cancela cuando quieras*",
     footerAssureNote: "* Oferta por tiempo limitado, solo por lanzamiento: sin contrato y cancelas cuando quieras.",
-    heroBtnSecondary: "Ver cómo funciona",
-    trustedBy: "La confianza de dueños de negocio en distintas industrias",
     worksWith: "Construido con tecnología de confianza",
     seeItTitle: "Míralo en acción",
     seeItSubtitle:
@@ -172,17 +125,6 @@ export const TEXT = {
     waName: "Asistente de ElevateBiz",
     waOnline: "en línea",
     waMessagePlaceholder: "Mensaje",
-    painTitle: "Nuestra misión: IA para todos",
-    painSubtitle:
-      "Creemos que la IA no debería ser solo para grandes empresas con grandes presupuestos. La hacemos simple, útil y al alcance de cada dueño de negocio.",
-    pain1Bold: "Quitamos la complejidad",
-    pain1: ", incluso de nuestras palabras. Elegimos un lenguaje claro en lugar de tecnicismos, para que cada dueño de negocio entienda lo que construimos.",
-    pain2Bold: "Nos encargamos de lo técnico",
-    pain2: ", para que no tengas que preocuparte por lo complejo de la tecnología. Tú solo disfruta los resultados.",
-    pain3Bold: "Estamos a tu lado",
-    pain3: ", porque emprender es difícil y hermoso, y queremos hacerlo más ligero.",
-    pain4Bold: "Tu propio asesor tecnológico",
-    pain4: ", que te recomienda lo mejor para tu negocio, como tener un ingeniero en tu equipo.",
     servicesTitle: "Lo que construimos para ti",
     svc1Title: "Agentes de IA para tus clientes",
     svc1Desc:
@@ -199,17 +141,7 @@ export const TEXT = {
     svc5Title: "Vive mientras tu negocio crece",
     svc5Desc:
       "Deja que la IA se encargue de hacer crecer tu negocio, de las reservas al seguimiento. Tú disfruta tu tiempo libre.",
-    svcMore: "Ver más",
     howTitle: "Así de simple",
-    step1Label: "Paso 1",
-    step1Title: "Hablamos de tu negocio",
-    step1Desc: "Una llamada de 45 minutos para entender qué te quita más tiempo.",
-    step2Label: "Paso 2",
-    step2Title: "Lo construimos por ti",
-    step2Desc: "Diseñamos y configuramos todo. Tú no tocas nada técnico.",
-    step3Label: "Paso 3",
-    step3Title: "Recuperas tu tiempo",
-    step3Desc: "Empiezas a ver resultados desde la primera semana.",
     whoTitle: "Mira cómo se asigna un lead automáticamente",
     diagSubtitle:
       "Sin paneles que revisar. El lead correcto llega a la persona correcta por sí solo.",
@@ -221,9 +153,6 @@ export const TEXT = {
     diagAssignedBadge: "ASIGNADO",
     faqTitle: "Preguntas y respuestas",
     faqSubtitle: "Lo que los dueños de negocio suelen preguntarnos antes de empezar.",
-    testimonialQuote:
-      "[CITA DE CLIENTE: cómo ElevateBiz le ahorró tiempo o le trajo más clientes]",
-    testimonialName: "[Nombre del cliente], [Nombre del negocio]",
     newsletterTitle: "¿Aún no estás listo para hablar?",
     newsletterSubtitle:
       "Recibe una idea práctica de automatización para tu negocio en tu correo, cada par de semanas. O déjanos un mensaje y te respondemos.",
@@ -245,22 +174,9 @@ export const TEXT = {
     formSuccessGeneric: "¡Gracias! Un asesor te contactará pronto.",
     formDepartments: { sales: "Ventas", support: "Soporte", partnerships: "Alianzas" } as Record<string, string>,
     ctaTitle: "¿Listo para recuperar tu tiempo?",
-    ctaSubtitle: "Haz el diagnóstico gratis y descubre cómo están hoy tu marketing, tu presencia en línea y tu automatización.",
-    ctaButton: "Haz el diagnóstico gratis",
-    footerTagline: "Automatización y marketing con IA para pequeñas y medianas empresas.",
-    footerBookCall: "Haz el diagnóstico",
     footerBackToTop: "Volver al inicio",
     footerCopyright: "© 2026 ElevateBiz. Todos los derechos reservados.",
-    footerDemoNotice: "Este es un sitio de demostración, sigue en desarrollo.",
     footerPrivacy: "Política de privacidad",
-    previewNotice:
-      "Modo vista previa: algunas funciones ya están desarrolladas, pero las mantenemos desactivadas a propósito hasta nuestro lanzamiento oficial.",
-    previewNoteTitle: "Mientras tanto:",
-    previewNoteChatBold: "¿Tienes preguntas?",
-    previewNoteChat: "Escríbele a nuestro chatbot; ya está activo y listo para ayudarte.",
-    previewNoteMoreBold: "¿Necesitas más información?",
-    previewNoteMore: "Llena el formulario de contacto.",
-    previewNoticeButton: "Entendido",
     cookieText: "Usamos cookies para medir cómo se usa el sitio y mejorarlo. Puedes aceptarlas todas o elegir cuáles permitir.",
     cookieAccept: "Aceptar todas",
     cookieSettings: "Configuración de cookies",

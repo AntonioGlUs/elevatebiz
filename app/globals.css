@@ -306,7 +306,7 @@ body:not(:has(.site)) a:hover {
   flex-direction: column;
   width: 100%;
   margin-inline: 0;
-  padding: 24px 24px 44px clamp(24px, 4vw, 56px);
+  padding: 84px 24px 44px clamp(24px, 9vw, 140px);
 }
 .hero .container h1 {
   margin-top: auto;
